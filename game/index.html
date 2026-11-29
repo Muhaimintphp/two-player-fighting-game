@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d0705;
+    min-height: 100%;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #stage {
+    width: min(1280px, 100%);
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 0 60px rgba(255, 110, 20, 0.25), 0 0 0 1px #3a1c0d;
+    background: #160b06;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    image-rendering: auto;
+  }
+  #help {
+    color: #c9a37a;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.6;
+    max-width: 1280px;
+  }
+  #help b { color: #ffd9a0; }
+  #help .p1 { color: #ff7a5c; }
+  #help .p2 { color: #6db3ff; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="help">
+  <span class="p1"><b>KIRA (Player 1):</b> A / D move &nbsp;·&nbsp; W jump &nbsp;·&nbsp; S block &nbsp;·&nbsp; F punch &nbsp;·&nbsp; G kick</span>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <span class="p2"><b>BRAM (Player 2):</b> ← / → move &nbsp;·&nbsp; ↑ jump &nbsp;·&nbsp; ↓ block &nbsp;·&nbsp; K punch &nbsp;·&nbsp; L kick</span>
+  &nbsp;&nbsp;|&nbsp;&nbsp; Enter to start &nbsp;·&nbsp; R to rematch &nbsp;·&nbsp; Best of 3 rounds, 60 seconds each
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
